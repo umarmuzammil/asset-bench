@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.log
+
+# working data, the tool fills these in
+Assets/
+Dropbox/
+
+# local state, recreated on first run with your own paths
+toolConfig.json
+routineConfig.json
